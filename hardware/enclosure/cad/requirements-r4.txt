@@ -1,0 +1,11 @@
+# Tested CPython 3.12 build and validation environment.
+# VTK on this host is provided by the system package python3-vtk9.
+manifold3d==3.5.4
+trimesh==4.12.2
+numpy==1.26.4
+scipy==1.11.4
+Pillow==10.2.0
+vtk>=9.1,<10
+# Optional analytic backend (not exercised): cadquery==2.8.0
+
+# Optional SVG diagram rasterization: system ImageMagick or CairoSVG.

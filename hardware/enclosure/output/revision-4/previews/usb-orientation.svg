@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="680" viewBox="0 0 1200 680">
+<rect width="1200" height="680" fill="#f7f9fa"/>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif;fill:#26343d} .title{font-size:27px;font-weight:bold} .body{font-size:19px} .small{font-size:16px}</style>
+<text x="35" y="40" class="title">R4 USB POSITION / SAME BOARD, TWO VIEWS</text>
+<text x="40" y="86" class="body">SCREEN FACING YOU: socket LEFT</text>
+<circle cx="300" cy="310.0" r="204.49" fill="#ead8a2" stroke="#907c48" stroke-width="2"/>
+<rect x="219.425" y="462.30999999999995" width="161.15" height="70" fill="#ead8a2" stroke="#907c48" stroke-width="2"/>
+<circle cx="300" cy="310.0" r="195.965" fill="#19272d"/>
+<path d="M 300 102 V 537.31" stroke="#85969e" stroke-width="1.5" stroke-dasharray="6 6"/>
+<rect x="219.425" y="502.30999999999995" width="99.0" height="30" rx="14" fill="#505d64" stroke="#23343b" stroke-width="2"/>
+<rect x="228.425" y="511.30999999999995" width="81.0" height="12" rx="5" fill="#172025"/>
+<text x="75" y="560.31" class="small">9.00 mm socket; 14.65 mm centered flare</text>
+<text x="105" y="585" class="body">Socket center: −2.825 mm in this view</text>
+<text x="130" y="615" class="small">USB points DOWN. Centerline is dashed.</text>
+<text x="640" y="86" class="body">LOOKING AT REAR: socket RIGHT</text>
+<circle cx="900" cy="310.0" r="204.49" fill="#ead8a2" stroke="#907c48" stroke-width="2"/>
+<rect x="819.425" y="462.30999999999995" width="161.15" height="70" fill="#ead8a2" stroke="#907c48" stroke-width="2"/>
+<circle cx="900" cy="310.0" r="195.965" fill="#c9b16f"/>
+<path d="M 900 102 V 537.31" stroke="#85969e" stroke-width="1.5" stroke-dasharray="6 6"/>
+<rect x="881.575" y="502.30999999999995" width="99.0" height="30" rx="14" fill="#505d64" stroke="#23343b" stroke-width="2"/>
+<rect x="890.575" y="511.30999999999995" width="81.0" height="12" rx="5" fill="#172025"/>
+<text x="675" y="560.31" class="small">9.00 mm socket; 14.65 mm centered flare</text>
+<text x="705" y="585" class="body">Socket center: +2.825 mm in this view</text>
+<text x="730" y="615" class="small">USB points DOWN. Centerline is dashed.</text>
+<text x="35" y="660" class="small">Schematic projection. Front and rear views show the same board, with USB pointing down.</text></svg>

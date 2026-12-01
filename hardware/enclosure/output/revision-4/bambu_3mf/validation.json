@@ -1,0 +1,338 @@
+{
+  "pass": true,
+  "plate_count": 3,
+  "part_count": 15,
+  "material": "PETG",
+  "plates": [
+    {
+      "file": "C3-Robot-R4-White-A1-PETG.3mf",
+      "pass": true,
+      "objects": [
+        {
+          "name": "front_shell",
+          "bounds": [
+            [
+              64.2808914,
+              51.3723145,
+              0.0
+            ],
+            [
+              118.6808929,
+              138.3223114,
+              41.7432289
+            ]
+          ],
+          "closed": true
+        },
+        {
+          "name": "rear_cover",
+          "bounds": [
+            [
+              136.680893,
+              51.3723145,
+              0.0
+            ],
+            [
+              191.7191086,
+              132.1823121,
+              24.7999992
+            ]
+          ],
+          "closed": true
+        },
+        {
+          "name": "board_retainer",
+          "bounds": [
+            [
+              64.2808914,
+              156.322311,
+              0.0
+            ],
+            [
+              115.2625465,
+              204.6276851,
+              18.2000008
+            ]
+          ],
+          "closed": true
+        },
+        {
+          "name": "arm_waving",
+          "bounds": [
+            [
+              133.262547,
+              156.322311,
+              0.0
+            ],
+            [
+              152.262547,
+              176.12231020000002,
+              10.0
+            ]
+          ],
+          "closed": true
+        },
+        {
+          "name": "arm_resting",
+          "bounds": [
+            [
+              170.262547,
+              156.322311,
+              0.0
+            ],
+            [
+              183.762547,
+              168.822311,
+              12.5
+            ]
+          ],
+          "closed": true
+        }
+      ],
+      "settings_present": true,
+      "native_bambu_open_verified": false,
+      "sliced": false,
+      "petg_profile_verified": true,
+      "handedness": {
+        "pass": true,
+        "view": "Screen facing you, USB down",
+        "side": "left",
+        "socket_center_x_mm": -2.825,
+        "full_body_probe_intersections_mm3": {
+          "screen_left": 0,
+          "screen_right": 0.02699999999999983
+        }
+      },
+      "independent_assimp_import": {
+        "instances": 5,
+        "faces": 116566,
+        "bounds": [
+          [
+            64.2808914185,
+            51.3723144531,
+            0
+          ],
+          [
+            191.719116211,
+            204.627685547,
+            41.7432289124
+          ]
+        ]
+      }
+    },
+    {
+      "file": "C3-Robot-R4-Teal-A1-PETG.3mf",
+      "pass": true,
+      "objects": [
+        {
+          "name": "scarf",
+          "bounds": [
+            [
+              68.3999996,
+              101.827796,
+              0.0
+            ],
+            [
+              119.1999988,
+              120.17220400000001,
+              35.4720345
+            ]
+          ],
+          "closed": true
+        },
+        {
+          "name": "foot_pad_left",
+          "bounds": [
+            [
+              137.199999,
+              101.827796,
+              0.0
+            ],
+            [
+              153.3999998,
+              117.9277964,
+              5.30000019
+            ]
+          ],
+          "closed": true
+        },
+        {
+          "name": "foot_pad_right",
+          "bounds": [
+            [
+              171.4,
+              101.827796,
+              0.0
+            ],
+            [
+              187.6000008,
+              117.9277964,
+              5.30000019
+            ]
+          ],
+          "closed": true
+        },
+        {
+          "name": "ear_left",
+          "bounds": [
+            [
+              68.3999996,
+              138.172204,
+              0.0
+            ],
+            [
+              88.3999996,
+              154.172204,
+              11.6999998
+            ]
+          ],
+          "closed": true
+        },
+        {
+          "name": "ear_right",
+          "bounds": [
+            [
+              106.4,
+              138.172204,
+              0.0
+            ],
+            [
+              126.4,
+              154.172204,
+              11.6999998
+            ]
+          ],
+          "closed": true
+        },
+        {
+          "name": "antenna_ball",
+          "bounds": [
+            [
+              144.4,
+              138.172204,
+              0.0
+            ],
+            [
+              154.4,
+              148.172204,
+              9.77274323
+            ]
+          ],
+          "closed": true
+        }
+      ],
+      "settings_present": true,
+      "native_bambu_open_verified": false,
+      "sliced": false,
+      "petg_profile_verified": true,
+      "independent_assimp_import": {
+        "instances": 6,
+        "faces": 45802,
+        "bounds": [
+          [
+            68.4000015259,
+            101.827796936,
+            0
+          ],
+          [
+            187.599990845,
+            154.172210693,
+            35.4720344543
+          ]
+        ]
+      }
+    },
+    {
+      "file": "C3-Robot-R4-Charcoal-A1-PETG.3mf",
+      "pass": true,
+      "objects": [
+        {
+          "name": "screen_bezel",
+          "bounds": [
+            [
+              78.3999996,
+              94.4999996,
+              0.0
+            ],
+            [
+              123.6000004,
+              139.7000004,
+              5.5999999
+            ]
+          ],
+          "closed": true
+        },
+        {
+          "name": "hand_waving",
+          "bounds": [
+            [
+              141.6,
+              94.4999996,
+              0.0
+            ],
+            [
+              150.6,
+              103.4999996,
+              11.0
+            ]
+          ],
+          "closed": true
+        },
+        {
+          "name": "hand_resting",
+          "bounds": [
+            [
+              168.6,
+              94.4999996,
+              0.0
+            ],
+            [
+              177.6,
+              103.4999996,
+              10.3000002
+            ]
+          ],
+          "closed": true
+        },
+        {
+          "name": "antenna_stem",
+          "bounds": [
+            [
+              78.3999996,
+              157.7,
+              0.0
+            ],
+            [
+              89.7435589,
+              161.49999995,
+              5.30961847
+            ]
+          ],
+          "closed": true
+        }
+      ],
+      "settings_present": true,
+      "native_bambu_open_verified": false,
+      "sliced": false,
+      "petg_profile_verified": true,
+      "independent_assimp_import": {
+        "instances": 4,
+        "faces": 17762,
+        "bounds": [
+          [
+            78.4000015259,
+            94.5,
+            0
+          ],
+          [
+            177.600006104,
+            161.5,
+            11
+          ]
+        ]
+      }
+    }
+  ],
+  "native_bambu_open_verified": false,
+  "sliced": false
+}

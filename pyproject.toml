@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "codex-buddy"
+version = "0.8.0"
+requires-python = ">=3.12"
+dependencies = ["aiohttp==3.14.5", "PyYAML==6.0.3", "pyserial==3.5"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10", "pytest-asyncio>=0.24,<2", "Pillow>=11,<14", "platformio==6.1.18", "esptool==5.4.0"]
+
+[project.scripts]
+buddy = "bridge.main:main"
+
+[tool.setuptools]
+packages = ["bridge"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]

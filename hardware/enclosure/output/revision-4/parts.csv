@@ -1,0 +1,16 @@
+part,color,quantity,volume_cm3,print_orientation_note
+ear_left,teal,1,1.565,Flat inner face on bed; light support under pegs.
+ear_right,teal,1,1.565,Flat inner face on bed; light support under pegs.
+foot_pad_left,teal,1,0.358,"Rounded outer face toward bed, pegs upward; localized support beneath the curved face."
+foot_pad_right,teal,1,0.358,"Rounded outer face toward bed, pegs upward; localized support beneath the curved face."
+arm_waving,white,1,1.324,"Arm on its broad side, local supports at the shoulder pins."
+hand_waving,charcoal,1,0.401,"Rounded tip toward bed, locating peg upward; localized support beneath the curved face."
+arm_resting,white,1,0.842,"Arm on its broad side, local supports at the shoulder pins."
+hand_resting,charcoal,1,0.369,"Rounded tip toward bed, locating peg upward; localized support beneath the curved face."
+scarf,teal,1,2.08,Print on its side with localized support; attach after electronics and cable are fitted.
+antenna_stem,charcoal,1,0.097,Print on side with support; cosmetic antenna only.
+antenna_ball,teal,1,0.492,"Socket toward bed, with localized support."
+front_shell,white,1,23.062,Rear side toward bed; fitted front lip upward. Tree support beneath curved body and rear collar; keep insert bores and contact faces clear.
+rear_cover,white,1,13.252,"Open side upward; supports beneath the convex outside, avoid insert mating pads. Integral 2.8 mm lower cable hatch with an open-bottom cable notch."
+screen_bezel,charcoal,1,1.178,Front ring face on bed; locating pegs upward.
+board_retainer,white,1,4.177,"Rear flange flat on bed, PCB lands upward. Broad 3 mm walls; print without supports, bridges below 8 mm."

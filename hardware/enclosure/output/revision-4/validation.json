@@ -1,0 +1,1969 @@
+{
+  "backend": "manifold",
+  "printable_parts": {
+    "ear_left": {
+      "pass": true,
+      "closed": true,
+      "volume_mm3": 1565.0683347064466,
+      "triangles": 6104,
+      "plate_dimensions_mm": [
+        20.0,
+        16.0,
+        11.699999809265137
+      ]
+    },
+    "ear_right": {
+      "pass": true,
+      "closed": true,
+      "volume_mm3": 1565.0683346996157,
+      "triangles": 6104,
+      "plate_dimensions_mm": [
+        20.0,
+        16.0,
+        11.699999809265137
+      ]
+    },
+    "foot_pad_left": {
+      "pass": true,
+      "closed": true,
+      "volume_mm3": 357.96388518979916,
+      "triangles": 5240,
+      "plate_dimensions_mm": [
+        16.200000762939453,
+        16.100000381469727,
+        5.300000190734863
+      ]
+    },
+    "foot_pad_right": {
+      "pass": true,
+      "closed": true,
+      "volume_mm3": 357.9638851897992,
+      "triangles": 5240,
+      "plate_dimensions_mm": [
+        16.200000762939453,
+        16.100000381469727,
+        5.300000190734863
+      ]
+    },
+    "arm_waving": {
+      "pass": true,
+      "closed": true,
+      "volume_mm3": 1323.670513687886,
+      "triangles": 13694,
+      "plate_dimensions_mm": [
+        19.0,
+        19.799999237060547,
+        10.0
+      ]
+    },
+    "hand_waving": {
+      "pass": true,
+      "closed": true,
+      "volume_mm3": 400.723984122058,
+      "triangles": 7352,
+      "plate_dimensions_mm": [
+        9.0,
+        9.0,
+        11.0
+      ]
+    },
+    "arm_resting": {
+      "pass": true,
+      "closed": true,
+      "volume_mm3": 841.6546918252952,
+      "triangles": 10494,
+      "plate_dimensions_mm": [
+        13.5,
+        12.5,
+        12.5
+      ]
+    },
+    "hand_resting": {
+      "pass": true,
+      "closed": true,
+      "volume_mm3": 368.81931137565726,
+      "triangles": 6846,
+      "plate_dimensions_mm": [
+        9.0,
+        9.0,
+        10.300000190734863
+      ]
+    },
+    "scarf": {
+      "pass": true,
+      "closed": true,
+      "volume_mm3": 2080.4609799276927,
+      "triangles": 14328,
+      "plate_dimensions_mm": [
+        50.79999923706055,
+        18.34440803527832,
+        35.4720344543457
+      ]
+    },
+    "antenna_stem": {
+      "pass": true,
+      "closed": true,
+      "volume_mm3": 97.27888146360499,
+      "triangles": 1020,
+      "plate_dimensions_mm": [
+        11.343559265136719,
+        3.799999952316284,
+        5.3096184730529785
+      ]
+    },
+    "antenna_ball": {
+      "pass": true,
+      "closed": true,
+      "volume_mm3": 492.4859767053272,
+      "triangles": 8786,
+      "plate_dimensions_mm": [
+        10.0,
+        10.0,
+        9.772743225097656
+      ]
+    },
+    "front_shell": {
+      "pass": true,
+      "closed": true,
+      "volume_mm3": 23061.707296194756,
+      "triangles": 60260,
+      "plate_dimensions_mm": [
+        54.400001525878906,
+        86.94999694824219,
+        41.743228912353516
+      ]
+    },
+    "rear_cover": {
+      "pass": true,
+      "closed": true,
+      "volume_mm3": 13252.21172844718,
+      "triangles": 26492,
+      "plate_dimensions_mm": [
+        55.03821563720703,
+        80.80999755859375,
+        24.799999237060547
+      ]
+    },
+    "screen_bezel": {
+      "pass": true,
+      "closed": true,
+      "volume_mm3": 1178.2630865969766,
+      "triangles": 2544,
+      "plate_dimensions_mm": [
+        45.20000076293945,
+        45.20000076293945,
+        5.599999904632568
+      ]
+    },
+    "board_retainer": {
+      "pass": true,
+      "closed": true,
+      "volume_mm3": 4176.739609094081,
+      "triangles": 5626,
+      "plate_dimensions_mm": [
+        50.98165512084961,
+        48.30537414550781,
+        18.200000762939453
+      ]
+    }
+  },
+  "fit_tests": {},
+  "clashes": [],
+  "fit_proxy_intersections": {
+    "ear_left": {
+      "board_envelope": 0,
+      "central_component_keepout": 0,
+      "usb_plug_clearance": 0,
+      "usb_cable_route": 0
+    },
+    "ear_right": {
+      "board_envelope": 0,
+      "central_component_keepout": 0,
+      "usb_plug_clearance": 0,
+      "usb_cable_route": 0
+    },
+    "foot_pad_left": {
+      "board_envelope": 0,
+      "central_component_keepout": 0,
+      "usb_plug_clearance": 0,
+      "usb_cable_route": 0
+    },
+    "foot_pad_right": {
+      "board_envelope": 0,
+      "central_component_keepout": 0,
+      "usb_plug_clearance": 0,
+      "usb_cable_route": 0
+    },
+    "arm_waving": {
+      "board_envelope": 0,
+      "central_component_keepout": 0,
+      "usb_plug_clearance": 0,
+      "usb_cable_route": 0
+    },
+    "hand_waving": {
+      "board_envelope": 0,
+      "central_component_keepout": 0,
+      "usb_plug_clearance": 0,
+      "usb_cable_route": 0
+    },
+    "arm_resting": {
+      "board_envelope": 0,
+      "central_component_keepout": 0,
+      "usb_plug_clearance": 0,
+      "usb_cable_route": 0
+    },
+    "hand_resting": {
+      "board_envelope": 0,
+      "central_component_keepout": 0,
+      "usb_plug_clearance": 0,
+      "usb_cable_route": 0
+    },
+    "scarf": {
+      "board_envelope": 0,
+      "central_component_keepout": 0,
+      "usb_plug_clearance": 3.552713678800501e-15,
+      "usb_cable_route": 0
+    },
+    "antenna_stem": {
+      "board_envelope": 0,
+      "central_component_keepout": 0,
+      "usb_plug_clearance": 0,
+      "usb_cable_route": 0
+    },
+    "antenna_ball": {
+      "board_envelope": 0,
+      "central_component_keepout": 0,
+      "usb_plug_clearance": 0,
+      "usb_cable_route": 0
+    },
+    "front_shell": {
+      "board_envelope": 0,
+      "central_component_keepout": 0,
+      "usb_plug_clearance": 9.182861719289614e-14,
+      "usb_cable_route": 4.992544974808042e-10
+    },
+    "rear_cover": {
+      "board_envelope": 0,
+      "central_component_keepout": 0,
+      "usb_plug_clearance": 3.899658373995862e-15,
+      "usb_cable_route": 0
+    },
+    "screen_bezel": {
+      "board_envelope": 0,
+      "central_component_keepout": 0,
+      "usb_plug_clearance": 0,
+      "usb_cable_route": 0
+    },
+    "board_retainer": {
+      "board_envelope": 0,
+      "central_component_keepout": 0,
+      "usb_plug_clearance": 0,
+      "usb_cable_route": 0
+    }
+  },
+  "step_topology_roundtrip": {
+    "ear_left": {
+      "pass": true,
+      "bounds_error_mm": 7.629394538355427e-07,
+      "volume_error_mm3": 0.00011757110041799024
+    },
+    "ear_right": {
+      "pass": true,
+      "bounds_error_mm": 7.629394538355427e-07,
+      "volume_error_mm3": 0.0001175642712496483
+    },
+    "foot_pad_left": {
+      "pass": true,
+      "bounds_error_mm": 7.629394538355427e-07,
+      "volume_error_mm3": 1.997095012029604e-06
+    },
+    "foot_pad_right": {
+      "pass": true,
+      "bounds_error_mm": 7.629394538355427e-07,
+      "volume_error_mm3": 1.997094955186185e-06
+    },
+    "arm_waving": {
+      "pass": true,
+      "bounds_error_mm": 7.629394502828291e-07,
+      "volume_error_mm3": 4.4204681444171e-05
+    },
+    "hand_waving": {
+      "pass": true,
+      "bounds_error_mm": 0.0,
+      "volume_error_mm3": 3.788767855894548e-06
+    },
+    "arm_resting": {
+      "pass": true,
+      "bounds_error_mm": 0.0,
+      "volume_error_mm3": 1.547967315218557e-05
+    },
+    "hand_resting": {
+      "pass": true,
+      "bounds_error_mm": 7.629394538355427e-07,
+      "volume_error_mm3": 3.9339176225894334e-05
+    },
+    "scarf": {
+      "pass": true,
+      "bounds_error_mm": 1.534500860600474e-06,
+      "volume_error_mm3": 7.5246534834150225e-06
+    },
+    "antenna_stem": {
+      "pass": true,
+      "bounds_error_mm": 2.6454671342435176e-07,
+      "volume_error_mm3": 2.9626870912125014e-07
+    },
+    "antenna_ball": {
+      "pass": true,
+      "bounds_error_mm": 4.4645766195117176e-07,
+      "volume_error_mm3": 2.3074249554611015e-05
+    },
+    "front_shell": {
+      "pass": true,
+      "bounds_error_mm": 3.051757815342171e-06,
+      "volume_error_mm3": 0.000687119594658725
+    },
+    "rear_cover": {
+      "pass": true,
+      "bounds_error_mm": 3.051757815342171e-06,
+      "volume_error_mm3": 0.0001362176553811878
+    },
+    "screen_bezel": {
+      "pass": true,
+      "bounds_error_mm": 1.5258789076710855e-06,
+      "volume_error_mm3": 0.00031791548781257006
+    },
+    "board_retainer": {
+      "pass": true,
+      "bounds_error_mm": 3.051757815342171e-06,
+      "volume_error_mm3": 0.00021106776148371864
+    }
+  },
+  "native_cad_step_import_verified": false,
+  "physical_fit_verified": false,
+  "intersection_failure_threshold_mm3": 0.01,
+  "overlapping_bounding_box_pairs_checked": 31,
+  "rear_insertion_proxy_sweep": [
+    {
+      "rear_offset_mm": 0,
+      "overlap_mm3": 5.3600976738718553e-14
+    },
+    {
+      "rear_offset_mm": 2,
+      "overlap_mm3": 4.94286686233969e-14
+    },
+    {
+      "rear_offset_mm": 5,
+      "overlap_mm3": 6.694620443940813e-14
+    },
+    {
+      "rear_offset_mm": 10,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 20,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 40,
+      "overlap_mm3": 0
+    }
+  ],
+  "continuous_rear_insertion_sweep": {
+    "travel_mm": 40,
+    "overlap_mm3": 5.4867758557050617e-14,
+    "pass": true
+  },
+  "retainer_installation_samples": {
+    "travel_mm": 40,
+    "sample_interval_mm": 0.25,
+    "sample_count": 161,
+    "max_overlap_mm3": 0.0,
+    "worst_offset_mm": 0.0,
+    "pass": true,
+    "continuous_sweep_verified": false,
+    "obstacles": "Shell, bezel, installed board, component envelope, plug and cable"
+  },
+  "cable_loading_samples": [
+    {
+      "rear_offset_mm": 0.0,
+      "overlap_mm3": 4.992544974808042e-10
+    },
+    {
+      "rear_offset_mm": 0.25,
+      "overlap_mm3": 1.7966924063979317e-16
+    },
+    {
+      "rear_offset_mm": 0.5,
+      "overlap_mm3": 2.5122997215562548e-17
+    },
+    {
+      "rear_offset_mm": 0.75,
+      "overlap_mm3": 1.3933014355975437e-16
+    },
+    {
+      "rear_offset_mm": 1.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 1.25,
+      "overlap_mm3": 2.455006413003974e-16
+    },
+    {
+      "rear_offset_mm": 1.5,
+      "overlap_mm3": 1.299788998220669e-16
+    },
+    {
+      "rear_offset_mm": 1.75,
+      "overlap_mm3": 3.3467626998733013e-16
+    },
+    {
+      "rear_offset_mm": 2.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 2.25,
+      "overlap_mm3": 2.0110256233711599e-16
+    },
+    {
+      "rear_offset_mm": 2.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 2.75,
+      "overlap_mm3": 2.019529834161593e-16
+    },
+    {
+      "rear_offset_mm": 3.0,
+      "overlap_mm3": 2.151463686025923e-18
+    },
+    {
+      "rear_offset_mm": 3.25,
+      "overlap_mm3": 1.4580825154035526e-16
+    },
+    {
+      "rear_offset_mm": 3.5,
+      "overlap_mm3": 1.781174762804233e-16
+    },
+    {
+      "rear_offset_mm": 3.75,
+      "overlap_mm3": 2.772135548455984e-16
+    },
+    {
+      "rear_offset_mm": 4.0,
+      "overlap_mm3": 1.4992821979580018e-16
+    },
+    {
+      "rear_offset_mm": 4.25,
+      "overlap_mm3": 1.2791891569434444e-16
+    },
+    {
+      "rear_offset_mm": 4.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 4.75,
+      "overlap_mm3": 1.4830191653707192e-16
+    },
+    {
+      "rear_offset_mm": 5.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 5.25,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 5.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 5.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 6.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 6.25,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 6.5,
+      "overlap_mm3": 1.1631795244874954e-16
+    },
+    {
+      "rear_offset_mm": 6.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 7.0,
+      "overlap_mm3": 3.7767505052174744e-17
+    },
+    {
+      "rear_offset_mm": 7.25,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 7.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 7.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 8.0,
+      "overlap_mm3": 3.911259337241457e-17
+    },
+    {
+      "rear_offset_mm": 8.25,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 8.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 8.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 9.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 9.25,
+      "overlap_mm3": 8.009204736057762e-17
+    },
+    {
+      "rear_offset_mm": 9.5,
+      "overlap_mm3": 7.749335027840143e-17
+    },
+    {
+      "rear_offset_mm": 9.75,
+      "overlap_mm3": 7.737137753399681e-17
+    },
+    {
+      "rear_offset_mm": 10.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 10.25,
+      "overlap_mm3": 2.8480635818478595e-17
+    },
+    {
+      "rear_offset_mm": 10.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 10.75,
+      "overlap_mm3": 2.6739136078923753e-17
+    },
+    {
+      "rear_offset_mm": 11.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 11.25,
+      "overlap_mm3": 8.853188364701947e-18
+    },
+    {
+      "rear_offset_mm": 11.5,
+      "overlap_mm3": 2.0857339293189892e-17
+    },
+    {
+      "rear_offset_mm": 11.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 12.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 12.25,
+      "overlap_mm3": 3.6591823321385775e-19
+    },
+    {
+      "rear_offset_mm": 12.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 12.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 13.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 13.25,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 13.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 13.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 14.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 14.25,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 14.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 14.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 15.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 15.25,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 15.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 15.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 16.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 16.25,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 16.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 16.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 17.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 17.25,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 17.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 17.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 18.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 18.25,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 18.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 18.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 19.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 19.25,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 19.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 19.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 20.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 20.25,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 20.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 20.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 21.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 21.25,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 21.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 21.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 22.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 22.25,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 22.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 22.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 23.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 23.25,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 23.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 23.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 24.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 24.25,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 24.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 24.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 25.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 25.25,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 25.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 25.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 26.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 26.25,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 26.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 26.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 27.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 27.25,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 27.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 27.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 28.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 28.25,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 28.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 28.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 29.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 29.25,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 29.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 29.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 30.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 30.25,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 30.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 30.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 31.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 31.25,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 31.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 31.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 32.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 32.25,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 32.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 32.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 33.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 33.25,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 33.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 33.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 34.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 34.25,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 34.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 34.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 35.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 35.25,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 35.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 35.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 36.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 36.25,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 36.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 36.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 37.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 37.25,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 37.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 37.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 38.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 38.25,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 38.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 38.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 39.0,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 39.25,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 39.5,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 39.75,
+      "overlap_mm3": 0
+    },
+    {
+      "rear_offset_mm": 40.0,
+      "overlap_mm3": 0
+    }
+  ],
+  "open_cover_cable_notch": {
+    "pass": true,
+    "lower_projection_contours": 1,
+    "note": "Single open outline, not a closed cable hole requiring connector threading."
+  },
+  "retainer_printability": {
+    "pass": true,
+    "layer_height_mm": 0.2,
+    "raster_pitch_mm": 0.05,
+    "max_unsupported_reach_mm": 3.492849839314596,
+    "twice_reach_span_estimate_mm": 6.985699678629192,
+    "window_chord_at_lip_mm": 7.015386377743985,
+    "minimum_working_wall_section_mm2": 258.64719848147433,
+    "floating_sections": [],
+    "layers": [
+      {
+        "height_mm": 0.1,
+        "section_area_mm2": 431.38689271911,
+        "max_unsupported_reach_mm": 0.0
+      },
+      {
+        "height_mm": 0.3,
+        "section_area_mm2": 431.3868927019905,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 0.5,
+        "section_area_mm2": 431.38689270049866,
+        "max_unsupported_reach_mm": 0.07071067811865477
+      },
+      {
+        "height_mm": 0.7,
+        "section_area_mm2": 431.3868927371849,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 0.9,
+        "section_area_mm2": 431.38689276626303,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 1.1,
+        "section_area_mm2": 431.38689274000575,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 1.3,
+        "section_area_mm2": 431.38689271871795,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 1.5,
+        "section_area_mm2": 431.386892711344,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 1.7,
+        "section_area_mm2": 431.3868927316586,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 1.9,
+        "section_area_mm2": 431.3868927012893,
+        "max_unsupported_reach_mm": 0.07071067811865477
+      },
+      {
+        "height_mm": 2.1,
+        "section_area_mm2": 431.3868927407253,
+        "max_unsupported_reach_mm": 0.07071067811865477
+      },
+      {
+        "height_mm": 2.3,
+        "section_area_mm2": 431.38689270197466,
+        "max_unsupported_reach_mm": 0.07071067811865477
+      },
+      {
+        "height_mm": 2.5,
+        "section_area_mm2": 258.6471985531671,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 2.7,
+        "section_area_mm2": 258.6471984908686,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 2.9,
+        "section_area_mm2": 258.64719848147433,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 3.1,
+        "section_area_mm2": 258.647198535536,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 3.3,
+        "section_area_mm2": 258.6471985574184,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 3.5,
+        "section_area_mm2": 258.6471985598842,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 3.7,
+        "section_area_mm2": 258.64719854512543,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 3.9,
+        "section_area_mm2": 258.6471985195582,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 4.1,
+        "section_area_mm2": 258.64719852886185,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 4.3,
+        "section_area_mm2": 258.64719854671637,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 4.5,
+        "section_area_mm2": 258.6471985476556,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 4.7,
+        "section_area_mm2": 258.64719855875387,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 4.9,
+        "section_area_mm2": 258.6471985808554,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 5.1,
+        "section_area_mm2": 258.6471985206863,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 5.3,
+        "section_area_mm2": 258.6471985104034,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 5.5,
+        "section_area_mm2": 258.6471985455998,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 5.7,
+        "section_area_mm2": 258.6471985528315,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 5.9,
+        "section_area_mm2": 258.64719854250757,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 6.1,
+        "section_area_mm2": 258.64719859158794,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 6.3,
+        "section_area_mm2": 258.6471985109837,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 6.5,
+        "section_area_mm2": 258.64719851003167,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 6.7,
+        "section_area_mm2": 258.64719855028994,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 6.9,
+        "section_area_mm2": 258.6471985559351,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 7.1,
+        "section_area_mm2": 258.64719857589733,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 7.3,
+        "section_area_mm2": 258.6471985440904,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 7.5,
+        "section_area_mm2": 258.64719849788486,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 7.7,
+        "section_area_mm2": 258.64719851219,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 7.9,
+        "section_area_mm2": 258.6471985549388,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 8.1,
+        "section_area_mm2": 258.647198502309,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 8.3,
+        "section_area_mm2": 258.64719857147924,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 8.5,
+        "section_area_mm2": 258.6471985133004,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 8.7,
+        "section_area_mm2": 258.6471985293524,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 8.9,
+        "section_area_mm2": 258.6471985198558,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 9.1,
+        "section_area_mm2": 258.64719852422354,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 9.3,
+        "section_area_mm2": 258.6471985253819,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 9.5,
+        "section_area_mm2": 258.6471985668884,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 9.7,
+        "section_area_mm2": 258.6471985376091,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 9.9,
+        "section_area_mm2": 258.64719850047663,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 10.1,
+        "section_area_mm2": 258.647198516073,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 10.3,
+        "section_area_mm2": 258.6471985193972,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 10.5,
+        "section_area_mm2": 249.24947817356323,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 10.7,
+        "section_area_mm2": 231.2500290383959,
+        "max_unsupported_reach_mm": 0.1
+      },
+      {
+        "height_mm": 10.9,
+        "section_area_mm2": 213.95421896798157,
+        "max_unsupported_reach_mm": 0.2
+      },
+      {
+        "height_mm": 11.1,
+        "section_area_mm2": 208.5236132821701,
+        "max_unsupported_reach_mm": 0.20615528128088303
+      },
+      {
+        "height_mm": 11.3,
+        "section_area_mm2": 207.04227138404167,
+        "max_unsupported_reach_mm": 0.25
+      },
+      {
+        "height_mm": 11.5,
+        "section_area_mm2": 205.55966852349837,
+        "max_unsupported_reach_mm": 0.25
+      },
+      {
+        "height_mm": 11.7,
+        "section_area_mm2": 204.07566862724892,
+        "max_unsupported_reach_mm": 0.25
+      },
+      {
+        "height_mm": 11.9,
+        "section_area_mm2": 202.58921841769268,
+        "max_unsupported_reach_mm": 0.25
+      },
+      {
+        "height_mm": 12.1,
+        "section_area_mm2": 201.10009595160358,
+        "max_unsupported_reach_mm": 0.25
+      },
+      {
+        "height_mm": 12.3,
+        "section_area_mm2": 199.6083015717389,
+        "max_unsupported_reach_mm": 0.25
+      },
+      {
+        "height_mm": 12.5,
+        "section_area_mm2": 198.11422808575375,
+        "max_unsupported_reach_mm": 0.25
+      },
+      {
+        "height_mm": 12.7,
+        "section_area_mm2": 246.58575685592106,
+        "max_unsupported_reach_mm": 3.492849839314596
+      },
+      {
+        "height_mm": 12.9,
+        "section_area_mm2": 247.693502960178,
+        "max_unsupported_reach_mm": 0.223606797749979
+      },
+      {
+        "height_mm": 13.1,
+        "section_area_mm2": 248.79507673309715,
+        "max_unsupported_reach_mm": 0.223606797749979
+      },
+      {
+        "height_mm": 13.3,
+        "section_area_mm2": 249.88732002882045,
+        "max_unsupported_reach_mm": 0.223606797749979
+      },
+      {
+        "height_mm": 13.5,
+        "section_area_mm2": 250.97364421486134,
+        "max_unsupported_reach_mm": 0.20615528128088303
+      },
+      {
+        "height_mm": 13.7,
+        "section_area_mm2": 251.51500377627653,
+        "max_unsupported_reach_mm": 0.1118033988749895
+      },
+      {
+        "height_mm": 13.9,
+        "section_area_mm2": 251.51500372639657,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 14.1,
+        "section_area_mm2": 251.51500371756944,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 14.3,
+        "section_area_mm2": 251.5150037478619,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 14.5,
+        "section_area_mm2": 251.51500371531196,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 14.7,
+        "section_area_mm2": 251.51500372398652,
+        "max_unsupported_reach_mm": 0.07071067811865477
+      },
+      {
+        "height_mm": 14.9,
+        "section_area_mm2": 251.51500377371048,
+        "max_unsupported_reach_mm": 0.07071067811865477
+      },
+      {
+        "height_mm": 15.1,
+        "section_area_mm2": 2.194221631330823,
+        "max_unsupported_reach_mm": 0.0
+      },
+      {
+        "height_mm": 15.3,
+        "section_area_mm2": 2.1942216306494418,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 15.5,
+        "section_area_mm2": 2.1942216292761643,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 15.7,
+        "section_area_mm2": 2.1942216313541962,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 15.9,
+        "section_area_mm2": 2.19422163020086,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 16.1,
+        "section_area_mm2": 2.19422163095233,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 16.3,
+        "section_area_mm2": 2.1942216299797046,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 16.5,
+        "section_area_mm2": 2.1942216291128456,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 16.7,
+        "section_area_mm2": 2.1942216291128083,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 16.9,
+        "section_area_mm2": 2.194221629979676,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 17.1,
+        "section_area_mm2": 2.194221630952369,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 17.3,
+        "section_area_mm2": 2.1942216302007767,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 17.5,
+        "section_area_mm2": 2.194221631354175,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 17.7,
+        "section_area_mm2": 2.194221629276136,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 17.9,
+        "section_area_mm2": 2.1942216306494315,
+        "max_unsupported_reach_mm": 0.05
+      },
+      {
+        "height_mm": 18.1,
+        "section_area_mm2": 2.194221631330833,
+        "max_unsupported_reach_mm": 0.05
+      }
+    ],
+    "native_slicer_verified": false,
+    "physical_bridging_verified": false,
+    "note": "Section screen only. Span estimate assumes both ends supported; inspect actual bridges in Bambu Studio."
+  },
+  "step_assembly_solid_count": 15,
+  "printed_geometry_stability": {
+    "uniform_density_center_mm": [
+      0.41936118474587164,
+      -0.6775842525212352,
+      38.53166523474425
+    ],
+    "support_polygon_mm": [
+      [
+        -11.0,
+        -18.857656478881836
+      ],
+      [
+        11.0,
+        -18.857656478881836
+      ],
+      [
+        11.392800331115723,
+        -18.841922760009766
+      ],
+      [
+        11.400298118591309,
+        -18.84160614013672
+      ],
+      [
+        11.413768768310547,
+        -18.839967727661133
+      ],
+      [
+        11.803007125854492,
+        -18.77316665649414
+      ],
+      [
+        11.962019920349121,
+        -18.72801399230957
+      ],
+      [
+        12.197280883789062,
+        -18.617490768432617
+      ],
+      [
+        12.203044891357422,
+        -18.613664627075195
+      ],
+      [
+        15.775350570678711,
+        -13.621781349182129
+      ],
+      [
+        16.050758361816406,
+        -13.225090026855469
+      ],
+      [
+        16.212114334106445,
+        -12.955642700195312
+      ],
+      [
+        16.364788055419922,
+        -12.670979499816895
+      ],
+      [
+        16.58372688293457,
+        -12.186186790466309
+      ],
+      [
+        16.612529754638672,
+        -12.114855766296387
+      ],
+      [
+        16.655244827270508,
+        -11.98449420928955
+      ],
+      [
+        16.786962509155273,
+        -11.563741683959961
+      ],
+      [
+        16.858381271362305,
+        -11.263386726379395
+      ],
+      [
+        16.907445907592773,
+        -11.02454662322998
+      ],
+      [
+        16.940874099731445,
+        -10.781173706054688
+      ],
+      [
+        16.974376678466797,
+        -10.502045631408691
+      ],
+      [
+        16.993881225585938,
+        -10.132938385009766
+      ],
+      [
+        16.99809455871582,
+        -10.0
+      ],
+      [
+        16.993881225585938,
+        -9.867061614990234
+      ],
+      [
+        16.974376678466797,
+        -9.497954368591309
+      ],
+      [
+        16.940874099731445,
+        -9.218826293945312
+      ],
+      [
+        16.907445907592773,
+        -8.97545337677002
+      ],
+      [
+        16.858381271362305,
+        -8.736613273620605
+      ],
+      [
+        16.786962509155273,
+        -8.436258316040039
+      ],
+      [
+        16.655244827270508,
+        -8.01550579071045
+      ],
+      [
+        16.612529754638672,
+        -7.885144233703613
+      ],
+      [
+        16.58372688293457,
+        -7.81381368637085
+      ],
+      [
+        16.364788055419922,
+        -7.329020977020264
+      ],
+      [
+        10.215326309204102,
+        4.191948890686035
+      ],
+      [
+        10.003881454467773,
+        4.560879230499268
+      ],
+      [
+        9.24728775024414,
+        5.6647047996521
+      ],
+      [
+        9.222216606140137,
+        5.696823596954346
+      ],
+      [
+        8.89924144744873,
+        6.051199436187744
+      ],
+      [
+        8.21871566772461,
+        6.794694900512695
+      ],
+      [
+        8.165870666503906,
+        6.845137596130371
+      ],
+      [
+        7.386970520019531,
+        7.4947309494018555
+      ],
+      [
+        7.015719890594482,
+        7.803024768829346
+      ],
+      [
+        6.982071876525879,
+        7.826956272125244
+      ],
+      [
+        5.825683116912842,
+        8.549159049987793
+      ],
+      [
+        5.439184665679932,
+        8.750993728637695
+      ],
+      [
+        4.622193813323975,
+        9.12685489654541
+      ],
+      [
+        3.5588629245758057,
+        9.520854949951172
+      ],
+      [
+        3.4245877265930176,
+        9.564494132995605
+      ],
+      [
+        3.262993574142456,
+        9.604185104370117
+      ],
+      [
+        2.2471232414245605,
+        9.838240623474121
+      ],
+      [
+        1.1403465270996094,
+        10.006117820739746
+      ],
+      [
+        1.1028423309326172,
+        10.01119327545166
+      ],
+      [
+        1.033076524734497,
+        10.01518726348877
+      ],
+      [
+        1.3471114584343458e-15,
+        10.052458763122559
+      ],
+      [
+        -1.033076524734497,
+        10.01518726348877
+      ],
+      [
+        -1.1028423309326172,
+        10.01119327545166
+      ],
+      [
+        -1.1403465270996094,
+        10.006117820739746
+      ],
+      [
+        -2.2471232414245605,
+        9.838240623474121
+      ],
+      [
+        -3.262993574142456,
+        9.604185104370117
+      ],
+      [
+        -3.4245877265930176,
+        9.564494132995605
+      ],
+      [
+        -3.5588629245758057,
+        9.520854949951172
+      ],
+      [
+        -4.622193813323975,
+        9.12685489654541
+      ],
+      [
+        -5.439184665679932,
+        8.750993728637695
+      ],
+      [
+        -5.825683116912842,
+        8.549159049987793
+      ],
+      [
+        -6.982071876525879,
+        7.826956272125244
+      ],
+      [
+        -7.015719890594482,
+        7.803024768829346
+      ],
+      [
+        -7.386970520019531,
+        7.4947309494018555
+      ],
+      [
+        -8.165870666503906,
+        6.845137596130371
+      ],
+      [
+        -8.21871566772461,
+        6.794694900512695
+      ],
+      [
+        -8.89924144744873,
+        6.051199436187744
+      ],
+      [
+        -9.222216606140137,
+        5.696823596954346
+      ],
+      [
+        -9.24728775024414,
+        5.6647047996521
+      ],
+      [
+        -10.003881454467773,
+        4.560879230499268
+      ],
+      [
+        -10.215326309204102,
+        4.191948890686035
+      ],
+      [
+        -16.364788055419922,
+        -7.329020977020264
+      ],
+      [
+        -16.58372688293457,
+        -7.81381368637085
+      ],
+      [
+        -16.612529754638672,
+        -7.885144233703613
+      ],
+      [
+        -16.655244827270508,
+        -8.01550579071045
+      ],
+      [
+        -16.786962509155273,
+        -8.436258316040039
+      ],
+      [
+        -16.858381271362305,
+        -8.736613273620605
+      ],
+      [
+        -16.907445907592773,
+        -8.97545337677002
+      ],
+      [
+        -16.940874099731445,
+        -9.218826293945312
+      ],
+      [
+        -16.974376678466797,
+        -9.497954368591309
+      ],
+      [
+        -16.993881225585938,
+        -9.867061614990234
+      ],
+      [
+        -16.99809455871582,
+        -10.0
+      ],
+      [
+        -16.993881225585938,
+        -10.132938385009766
+      ],
+      [
+        -16.974376678466797,
+        -10.502045631408691
+      ],
+      [
+        -16.940874099731445,
+        -10.781173706054688
+      ],
+      [
+        -16.907445907592773,
+        -11.02454662322998
+      ],
+      [
+        -16.858381271362305,
+        -11.263386726379395
+      ],
+      [
+        -16.786962509155273,
+        -11.563741683959961
+      ],
+      [
+        -16.655244827270508,
+        -11.98449420928955
+      ],
+      [
+        -16.612529754638672,
+        -12.114855766296387
+      ],
+      [
+        -16.58372688293457,
+        -12.186186790466309
+      ],
+      [
+        -16.364788055419922,
+        -12.670979499816895
+      ],
+      [
+        -16.212114334106445,
+        -12.955642700195312
+      ],
+      [
+        -16.050758361816406,
+        -13.225090026855469
+      ],
+      [
+        -15.775350570678711,
+        -13.621781349182129
+      ],
+      [
+        -12.203044891357422,
+        -18.613664627075195
+      ],
+      [
+        -12.197280883789062,
+        -18.617490768432617
+      ],
+      [
+        -11.962019920349121,
+        -18.72801399230957
+      ],
+      [
+        -11.803007125854492,
+        -18.77316665649414
+      ],
+      [
+        -11.413768768310547,
+        -18.839967727661133
+      ],
+      [
+        -11.400298118591309,
+        -18.84160614013672
+      ],
+      [
+        -11.392800331115723,
+        -18.841922760009766
+      ]
+    ],
+    "margin_mm": 10.653881691207614,
+    "pass": true,
+    "note": "Printed geometry only; excludes electronics mass, cable pull and surface friction."
+  },
+  "assembly_dimensions_mm": [
+    72.5,
+    42.0,
+    100.0
+  ],
+  "shared_fasteners": {
+    "insert_count": 3,
+    "thread": "M3",
+    "screw_length_mm": 16.0,
+    "insert_od_mm": 4.65,
+    "insert_length_mm": 5.73,
+    "pilot_mm": 4.3,
+    "pocket_depth_mm": 6.8,
+    "solid_floor_mm": 1.5,
+    "boss_od_mm": 8.5,
+    "under_head_to_insert_entry_mm": 10.0,
+    "screw_tip_clearance_mm": 0.7999999999999998
+  },
+  "usb_datum": {
+    "view": "screen front, USB down; X right, Y rear",
+    "socket_center_x_mm": -2.825,
+    "socket_center_y_mm": -8.52,
+    "total_rear_depth_from_screen_face_mm": 6.33,
+    "flare_width_mm": 14.65,
+    "cable_dimensions_provisional": true
+  },
+  "revision_1_contact_geometry_verified_by": "cad/test_revision4.py",
+  "faults": [],
+  "pass": true
+}

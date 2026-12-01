@@ -1,0 +1,544 @@
+{
+  "backend": "manifold",
+  "analytic_backend_tested": false,
+  "step_representation": "FACETED_BREP",
+  "units": "mm",
+  "release_scope": "complete robot",
+  "material": "PETG",
+  "assembly_bounds_mm": [
+    [
+      -36.0,
+      -22.0,
+      0.0
+    ],
+    [
+      36.5,
+      20.0,
+      100.0
+    ]
+  ],
+  "parameters": {
+    "head_diameter": 56.0,
+    "head_center_z": 58.0,
+    "head_core_front_y": -6.0,
+    "head_core_back_y": 8.0,
+    "head_cap_depth": 12.0,
+    "front_plane_y": -13.0,
+    "rear_split_y": 10.0,
+    "shell_wall": 2.0,
+    "body_radii": [
+      22.0,
+      21.0,
+      20.0
+    ],
+    "body_center": [
+      0.0,
+      -1.0,
+      17.0
+    ],
+    "circular_assembly_diameter": 37.18,
+    "board_upright_width": 37.2,
+    "board_upright_height": 38.8,
+    "display_face_diameter": 35.63,
+    "pcb_thickness": 1.17,
+    "measured_stack_depth": 3.03,
+    "drawing_stack_depth": 3.1,
+    "max_populated_depth": 7.85,
+    "board_radial_clearance": 0.3,
+    "rear_component_clearance": 0.5,
+    "bezel_opening": 36.23,
+    "bezel_outer_diameter": 45.2,
+    "bezel_thickness": 2.4,
+    "display_front_y": -13.2,
+    "pcb_retainer_axial_gap": 0.27,
+    "retainer_land_width": 0.5,
+    "retainer_land_angles_deg": [
+      90.0,
+      205.0,
+      335.0
+    ],
+    "usb_board_slot_width": 16.0,
+    "usb_plug_width": 14.0,
+    "usb_plug_depth": 10.0,
+    "usb_plug_length": 20.0,
+    "usb_cable_diameter": 4.0,
+    "usb_bend_radius": 12.0,
+    "insert_pilot_diameter": 4.3,
+    "insert_outer_diameter_reference": 4.65,
+    "insert_length": 5.73,
+    "insert_pocket_depth": 6.8,
+    "screw_clearance": 3.4,
+    "peg_diameter": 3.0,
+    "peg_radial_clearance": 0.2,
+    "assembly_gap": 0.2,
+    "mesh_segments": 128,
+    "colors": {
+      "white": "#F1ECE7",
+      "teal": "#15B5AD",
+      "charcoal": "#34383E",
+      "screen": "#10171C",
+      "pcb": "#BF942D"
+    },
+    "revision": 4,
+    "usb_socket_width": 9.0,
+    "usb_flare_width": 14.65,
+    "usb_socket_rear_depth": 6.33,
+    "usb_clearance_per_side": 0.5,
+    "insert_floor": 1.5,
+    "insert_boss_diameter": 8.5,
+    "screw_length": 16.0,
+    "shared_mount_radius": 24.7,
+    "insert_entry_y": 5.9,
+    "retainer_tab_rear_y": 8.3,
+    "screw_seat_y": 15.9,
+    "provisional_cable_dimensions": true,
+    "usb_socket_offset_x": -2.825,
+    "service_hatch_center_x": -1.25,
+    "retainer_wall_inner_radius": 19.4,
+    "retainer_wall_outer_radius": 22.4,
+    "retainer_post_window_half_angle_deg": 10.0,
+    "retainer_rear_flange_thickness": 2.4,
+    "integrated_cradle": true,
+    "antenna_mount_y": -5.0,
+    "print_material": "PETG"
+  },
+  "parts": [
+    {
+      "name": "ear_left",
+      "color": "teal",
+      "volume_mm3": 1565.068,
+      "triangles": 6104,
+      "assembly_bounds_mm": [
+        [
+          -36.0,
+          -7.0,
+          48.0
+        ],
+        [
+          -24.3,
+          9.0,
+          68.0
+        ]
+      ],
+      "print_dimensions_mm": [
+        20.0,
+        16.0,
+        11.700000000000003
+      ],
+      "print_rotation_deg": [
+        0,
+        -90,
+        0
+      ],
+      "print_note": "Flat inner face on bed; light support under pegs."
+    },
+    {
+      "name": "ear_right",
+      "color": "teal",
+      "volume_mm3": 1565.068,
+      "triangles": 6104,
+      "assembly_bounds_mm": [
+        [
+          24.3,
+          -7.0,
+          48.0
+        ],
+        [
+          36.0,
+          9.0,
+          68.0
+        ]
+      ],
+      "print_dimensions_mm": [
+        20.0,
+        16.0,
+        11.700000000000003
+      ],
+      "print_rotation_deg": [
+        0,
+        90,
+        0
+      ],
+      "print_note": "Flat inner face on bed; light support under pegs."
+    },
+    {
+      "name": "foot_pad_left",
+      "color": "teal",
+      "volume_mm3": 357.964,
+      "triangles": 5240,
+      "assembly_bounds_mm": [
+        [
+          -19.1,
+          -20.8,
+          0.0
+        ],
+        [
+          -2.9000000000000004,
+          -15.5,
+          16.1
+        ]
+      ],
+      "print_dimensions_mm": [
+        16.200000000000003,
+        16.1,
+        5.300000000000001
+      ],
+      "print_rotation_deg": [
+        90,
+        0,
+        0
+      ],
+      "print_note": "Rounded outer face toward bed, pegs upward; localized support beneath the curved face."
+    },
+    {
+      "name": "foot_pad_right",
+      "color": "teal",
+      "volume_mm3": 357.964,
+      "triangles": 5240,
+      "assembly_bounds_mm": [
+        [
+          2.9000000000000004,
+          -20.8,
+          0.0
+        ],
+        [
+          19.1,
+          -15.5,
+          16.1
+        ]
+      ],
+      "print_dimensions_mm": [
+        16.200000000000003,
+        16.1,
+        5.300000000000001
+      ],
+      "print_rotation_deg": [
+        90,
+        0,
+        0
+      ],
+      "print_note": "Rounded outer face toward bed, pegs upward; localized support beneath the curved face."
+    },
+    {
+      "name": "arm_waving",
+      "color": "white",
+      "volume_mm3": 1323.671,
+      "triangles": 13694,
+      "assembly_bounds_mm": [
+        [
+          16.0,
+          -6.0,
+          19.0
+        ],
+        [
+          35.0,
+          4.0,
+          38.80000000000001
+        ]
+      ],
+      "print_dimensions_mm": [
+        19.0,
+        19.80000000000001,
+        10.0
+      ],
+      "print_rotation_deg": [
+        90,
+        0,
+        0
+      ],
+      "print_note": "Arm on its broad side, local supports at the shoulder pins."
+    },
+    {
+      "name": "hand_waving",
+      "color": "charcoal",
+      "volume_mm3": 400.724,
+      "triangles": 7352,
+      "assembly_bounds_mm": [
+        [
+          27.5,
+          -5.5,
+          36.0
+        ],
+        [
+          36.5,
+          3.5,
+          47.0
+        ]
+      ],
+      "print_dimensions_mm": [
+        9.0,
+        9.0,
+        11.0
+      ],
+      "print_rotation_deg": [
+        180,
+        0,
+        0
+      ],
+      "print_note": "Rounded tip toward bed, locating peg upward; localized support beneath the curved face."
+    },
+    {
+      "name": "arm_resting",
+      "color": "white",
+      "volume_mm3": 841.655,
+      "triangles": 10494,
+      "assembly_bounds_mm": [
+        [
+          -29.5,
+          -8.5,
+          16.5
+        ],
+        [
+          -16.0,
+          4.0,
+          29.0
+        ]
+      ],
+      "print_dimensions_mm": [
+        13.5,
+        12.5,
+        12.5
+      ],
+      "print_rotation_deg": [
+        90,
+        0,
+        0
+      ],
+      "print_note": "Arm on its broad side, local supports at the shoulder pins."
+    },
+    {
+      "name": "hand_resting",
+      "color": "charcoal",
+      "volume_mm3": 368.819,
+      "triangles": 6846,
+      "assembly_bounds_mm": [
+        [
+          -29.5,
+          -8.5,
+          9.0
+        ],
+        [
+          -20.5,
+          0.5,
+          19.3
+        ]
+      ],
+      "print_dimensions_mm": [
+        9.0,
+        9.0,
+        10.3
+      ],
+      "print_rotation_deg": [
+        0,
+        0,
+        0
+      ],
+      "print_note": "Rounded tip toward bed, locating peg upward; localized support beneath the curved face."
+    },
+    {
+      "name": "scarf",
+      "color": "teal",
+      "volume_mm3": 2080.461,
+      "triangles": 14328,
+      "assembly_bounds_mm": [
+        [
+          -27.8,
+          -19.0,
+          16.2
+        ],
+        [
+          23.0,
+          16.472035226221355,
+          34.54440842537085
+        ]
+      ],
+      "print_dimensions_mm": [
+        50.8,
+        18.344408425370847,
+        35.47203522622135
+      ],
+      "print_rotation_deg": [
+        90,
+        0,
+        0
+      ],
+      "print_note": "Print on its side with localized support; attach after electronics and cable are fitted."
+    },
+    {
+      "name": "antenna_stem",
+      "color": "charcoal",
+      "volume_mm3": 97.279,
+      "triangles": 1020,
+      "assembly_bounds_mm": [
+        [
+          -3.460125752500364,
+          -6.9,
+          82.0
+        ],
+        [
+          1.8494926198337944,
+          -3.1,
+          93.34355900058833
+        ]
+      ],
+      "print_dimensions_mm": [
+        11.343559000588328,
+        3.8000000000000003,
+        5.309618372334159
+      ],
+      "print_rotation_deg": [
+        0,
+        90,
+        0
+      ],
+      "print_note": "Print on side with support; cosmetic antenna only."
+    },
+    {
+      "name": "antenna_ball",
+      "color": "teal",
+      "volume_mm3": 492.486,
+      "triangles": 8786,
+      "assembly_bounds_mm": [
+        [
+          -7.0,
+          -10.0,
+          90.22725722136327
+        ],
+        [
+          3.0,
+          0.0,
+          100.0
+        ]
+      ],
+      "print_dimensions_mm": [
+        10.0,
+        10.0,
+        9.772742778636726
+      ],
+      "print_rotation_deg": [
+        180,
+        0,
+        0
+      ],
+      "print_note": "Socket toward bed, with localized support."
+    },
+    {
+      "name": "front_shell",
+      "color": "white",
+      "volume_mm3": 23061.707,
+      "triangles": 60260,
+      "assembly_bounds_mm": [
+        [
+          -27.2,
+          -22.0,
+          0.0
+        ],
+        [
+          27.2,
+          19.743230752198322,
+          86.95
+        ]
+      ],
+      "print_dimensions_mm": [
+        54.4,
+        86.95,
+        41.74323075219832
+      ],
+      "print_rotation_deg": [
+        -90,
+        0,
+        0
+      ],
+      "print_note": "Rear side toward bed; fitted front lip upward. Tree support beneath curved body and rear collar; keep insert bores and contact faces clear."
+    },
+    {
+      "name": "rear_cover",
+      "color": "white",
+      "volume_mm3": 13252.212,
+      "triangles": 26492,
+      "assembly_bounds_mm": [
+        [
+          -27.5191087209178,
+          -4.800000000000001,
+          5.9900000000000055
+        ],
+        [
+          27.5191087209178,
+          20.0,
+          86.8
+        ]
+      ],
+      "print_dimensions_mm": [
+        55.0382174418356,
+        80.80999999999999,
+        24.800000000000004
+      ],
+      "print_rotation_deg": [
+        -90,
+        0,
+        0
+      ],
+      "print_note": "Open side upward; supports beneath the convex outside, avoid insert mating pads. Integral 2.8 mm lower cable hatch with an open-bottom cable notch."
+    },
+    {
+      "name": "screen_bezel",
+      "color": "charcoal",
+      "volume_mm3": 1178.263,
+      "triangles": 2544,
+      "assembly_bounds_mm": [
+        [
+          -22.6,
+          -15.6,
+          35.4
+        ],
+        [
+          22.6,
+          -10.0,
+          80.6
+        ]
+      ],
+      "print_dimensions_mm": [
+        45.2,
+        45.199999999999996,
+        5.600000000000001
+      ],
+      "print_rotation_deg": [
+        90,
+        0,
+        0
+      ],
+      "print_note": "Front ring face on bed; locating pegs upward."
+    },
+    {
+      "name": "board_retainer",
+      "color": "white",
+      "volume_mm3": 4176.74,
+      "triangles": 5626,
+      "assembly_bounds_mm": [
+        [
+          -25.490827473475633,
+          -9.9,
+          38.4946245631813
+        ],
+        [
+          25.490827473475626,
+          8.3,
+          86.8
+        ]
+      ],
+      "print_dimensions_mm": [
+        50.98165494695126,
+        48.3053754368187,
+        18.200000000000003
+      ],
+      "print_rotation_deg": [
+        -90,
+        0,
+        0
+      ],
+      "print_note": "Rear flange flat on bed, PCB lands upward. Broad 3 mm walls; print without supports, bridges below 8 mm."
+    }
+  ],
+  "cable_exit_center_z": 5.790000000000006,
+  "physical_fit_verified": false
+}

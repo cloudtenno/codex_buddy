@@ -1,0 +1,521 @@
+[
+  {
+    "title": "C3 Robot R4 - White PETG",
+    "printer": "Bambu Lab A1 0.4 nozzle",
+    "filament": "C3 Robot R4 Generic PETG @BBL A1",
+    "color": "#F1ECE7",
+    "bed_mm": [
+      256,
+      256
+    ],
+    "edge_margin_mm": 16.0,
+    "minimum_bbox_gap_mm": 18.0,
+    "native_bambu_open_verified": false,
+    "sliced": false,
+    "gcode_included": false,
+    "objects": [
+      {
+        "name": "front_shell",
+        "source": "output/revision-4/stl/front_shell.stl",
+        "object_id": 3,
+        "translation_mm": [
+          64.28089141845703,
+          51.372314453125,
+          0.0
+        ],
+        "post_rotation_deg": [
+          0,
+          0,
+          0
+        ],
+        "automatic_support": true,
+        "bounds_mm": [
+          [
+            64.28089141845703,
+            51.372314453125,
+            0.0
+          ],
+          [
+            118.68089294433594,
+            138.3223114013672,
+            41.743228912353516
+          ]
+        ],
+        "volume_mm3": 23061.705631859484
+      },
+      {
+        "name": "rear_cover",
+        "source": "output/revision-4/stl/rear_cover.stl",
+        "object_id": 5,
+        "translation_mm": [
+          136.68089294433594,
+          51.372314453125,
+          0.0
+        ],
+        "post_rotation_deg": [
+          0,
+          0,
+          0
+        ],
+        "automatic_support": true,
+        "bounds_mm": [
+          [
+            136.68089294433594,
+            51.372314453125,
+            0.0
+          ],
+          [
+            191.71910858154297,
+            132.18231201171875,
+            24.799999237060547
+          ]
+        ],
+        "volume_mm3": 13252.211764562055
+      },
+      {
+        "name": "board_retainer",
+        "source": "output/revision-4/stl/board_retainer.stl",
+        "object_id": 7,
+        "translation_mm": [
+          64.28089141845703,
+          156.3223114013672,
+          0.0
+        ],
+        "post_rotation_deg": [
+          0,
+          0,
+          0
+        ],
+        "automatic_support": false,
+        "bounds_mm": [
+          [
+            64.28089141845703,
+            156.3223114013672,
+            0.0
+          ],
+          [
+            115.26254653930664,
+            204.627685546875,
+            18.200000762939453
+          ]
+        ],
+        "volume_mm3": 4176.739858590875
+      },
+      {
+        "name": "arm_waving",
+        "source": "output/revision-4/stl/arm_waving.stl",
+        "object_id": 9,
+        "translation_mm": [
+          133.26254653930664,
+          156.3223114013672,
+          0.0
+        ],
+        "post_rotation_deg": [
+          0,
+          0,
+          0
+        ],
+        "automatic_support": true,
+        "bounds_mm": [
+          [
+            133.26254653930664,
+            156.3223114013672,
+            0.0
+          ],
+          [
+            152.26254653930664,
+            176.12231063842773,
+            10.0
+          ]
+        ],
+        "volume_mm3": 1323.670569364234
+      },
+      {
+        "name": "arm_resting",
+        "source": "output/revision-4/stl/arm_resting.stl",
+        "object_id": 11,
+        "translation_mm": [
+          170.26254653930664,
+          156.3223114013672,
+          0.0
+        ],
+        "post_rotation_deg": [
+          0,
+          0,
+          0
+        ],
+        "automatic_support": true,
+        "bounds_mm": [
+          [
+            170.26254653930664,
+            156.3223114013672,
+            0.0
+          ],
+          [
+            183.76254653930664,
+            168.8223114013672,
+            12.5
+          ]
+        ],
+        "volume_mm3": 841.654707997451
+      }
+    ],
+    "material": "PETG",
+    "stock_filament": "Generic PETG @BBL A1",
+    "release_scope": "Complete robot, single-color plate",
+    "insert_pilot_mm": 4.3,
+    "usb_screen_view_side": "left",
+    "wall_loops": 6,
+    "nozzle_temperature_c": 255,
+    "bed_temperature_c": 80,
+    "maximum_volumetric_flow_mm3_s": 8,
+    "support_top_z_distance_mm": 0.3,
+    "support_object_xy_distance_mm": 0.4
+  },
+  {
+    "title": "C3 Robot R4 - Teal PETG",
+    "printer": "Bambu Lab A1 0.4 nozzle",
+    "filament": "C3 Robot R4 Generic PETG @BBL A1",
+    "color": "#15B5AD",
+    "bed_mm": [
+      256,
+      256
+    ],
+    "edge_margin_mm": 16.0,
+    "minimum_bbox_gap_mm": 18.0,
+    "native_bambu_open_verified": false,
+    "sliced": false,
+    "gcode_included": false,
+    "objects": [
+      {
+        "name": "scarf",
+        "source": "output/revision-4/stl/scarf.stl",
+        "object_id": 3,
+        "translation_mm": [
+          68.39999961853027,
+          101.82779598236084,
+          0.0
+        ],
+        "post_rotation_deg": [
+          0,
+          0,
+          0
+        ],
+        "automatic_support": true,
+        "bounds_mm": [
+          [
+            68.39999961853027,
+            101.82779598236084,
+            0.0
+          ],
+          [
+            119.19999885559082,
+            120.17220401763916,
+            35.4720344543457
+          ]
+        ],
+        "volume_mm3": 2080.4609878672322
+      },
+      {
+        "name": "foot_pad_left",
+        "source": "output/revision-4/stl/foot_pad_left.stl",
+        "object_id": 5,
+        "translation_mm": [
+          137.19999885559082,
+          101.82779598236084,
+          0.0
+        ],
+        "post_rotation_deg": [
+          0,
+          0,
+          0
+        ],
+        "automatic_support": true,
+        "bounds_mm": [
+          [
+            137.19999885559082,
+            101.82779598236084,
+            0.0
+          ],
+          [
+            153.39999961853027,
+            117.92779636383057,
+            5.300000190734863
+          ]
+        ],
+        "volume_mm3": 357.96388418062685
+      },
+      {
+        "name": "foot_pad_right",
+        "source": "output/revision-4/stl/foot_pad_right.stl",
+        "object_id": 7,
+        "translation_mm": [
+          171.39999961853027,
+          101.82779598236084,
+          0.0
+        ],
+        "post_rotation_deg": [
+          0,
+          0,
+          0
+        ],
+        "automatic_support": true,
+        "bounds_mm": [
+          [
+            171.39999961853027,
+            101.82779598236084,
+            0.0
+          ],
+          [
+            187.60000038146973,
+            117.92779636383057,
+            5.300000190734863
+          ]
+        ],
+        "volume_mm3": 357.96388418062685
+      },
+      {
+        "name": "ear_left",
+        "source": "output/revision-4/stl/ear_left.stl",
+        "object_id": 9,
+        "translation_mm": [
+          68.39999961853027,
+          138.17220401763916,
+          0.0
+        ],
+        "post_rotation_deg": [
+          0,
+          0,
+          0
+        ],
+        "automatic_support": true,
+        "bounds_mm": [
+          [
+            68.39999961853027,
+            138.17220401763916,
+            0.0
+          ],
+          [
+            88.39999961853027,
+            154.17220401763916,
+            11.699999809265137
+          ]
+        ],
+        "volume_mm3": 1565.0683092368663
+      },
+      {
+        "name": "ear_right",
+        "source": "output/revision-4/stl/ear_right.stl",
+        "object_id": 11,
+        "translation_mm": [
+          106.39999961853027,
+          138.17220401763916,
+          0.0
+        ],
+        "post_rotation_deg": [
+          0,
+          0,
+          0
+        ],
+        "automatic_support": true,
+        "bounds_mm": [
+          [
+            106.39999961853027,
+            138.17220401763916,
+            0.0
+          ],
+          [
+            126.39999961853027,
+            154.17220401763916,
+            11.699999809265137
+          ]
+        ],
+        "volume_mm3": 1565.0683092406016
+      },
+      {
+        "name": "antenna_ball",
+        "source": "output/revision-4/stl/antenna_ball.stl",
+        "object_id": 13,
+        "translation_mm": [
+          144.39999961853027,
+          138.17220401763916,
+          0.0
+        ],
+        "post_rotation_deg": [
+          0,
+          0,
+          0
+        ],
+        "automatic_support": true,
+        "bounds_mm": [
+          [
+            144.39999961853027,
+            138.17220401763916,
+            0.0
+          ],
+          [
+            154.39999961853027,
+            148.17220401763916,
+            9.772743225097656
+          ]
+        ],
+        "volume_mm3": 492.4859629020966
+      }
+    ],
+    "material": "PETG",
+    "stock_filament": "Generic PETG @BBL A1",
+    "release_scope": "Complete robot, single-color plate",
+    "insert_pilot_mm": 4.3,
+    "usb_screen_view_side": "left",
+    "wall_loops": 6,
+    "nozzle_temperature_c": 255,
+    "bed_temperature_c": 80,
+    "maximum_volumetric_flow_mm3_s": 8,
+    "support_top_z_distance_mm": 0.3,
+    "support_object_xy_distance_mm": 0.4
+  },
+  {
+    "title": "C3 Robot R4 - Charcoal PETG",
+    "printer": "Bambu Lab A1 0.4 nozzle",
+    "filament": "C3 Robot R4 Generic PETG @BBL A1",
+    "color": "#34383E",
+    "bed_mm": [
+      256,
+      256
+    ],
+    "edge_margin_mm": 16.0,
+    "minimum_bbox_gap_mm": 18.0,
+    "native_bambu_open_verified": false,
+    "sliced": false,
+    "gcode_included": false,
+    "objects": [
+      {
+        "name": "screen_bezel",
+        "source": "output/revision-4/stl/screen_bezel.stl",
+        "object_id": 3,
+        "translation_mm": [
+          78.39999961853027,
+          94.49999964237213,
+          0.0
+        ],
+        "post_rotation_deg": [
+          0,
+          0,
+          0
+        ],
+        "automatic_support": false,
+        "bounds_mm": [
+          [
+            78.39999961853027,
+            94.49999964237213,
+            0.0
+          ],
+          [
+            123.60000038146973,
+            139.70000040531158,
+            5.599999904632568
+          ]
+        ],
+        "volume_mm3": 1178.2628832608716
+      },
+      {
+        "name": "hand_waving",
+        "source": "output/revision-4/stl/hand_waving.stl",
+        "object_id": 5,
+        "translation_mm": [
+          141.60000038146973,
+          94.49999964237213,
+          0.0
+        ],
+        "post_rotation_deg": [
+          0,
+          0,
+          0
+        ],
+        "automatic_support": true,
+        "bounds_mm": [
+          [
+            141.60000038146973,
+            94.49999964237213,
+            0.0
+          ],
+          [
+            150.60000038146973,
+            103.49999964237213,
+            11.0
+          ]
+        ],
+        "volume_mm3": 400.72397583715684
+      },
+      {
+        "name": "hand_resting",
+        "source": "output/revision-4/stl/hand_resting.stl",
+        "object_id": 7,
+        "translation_mm": [
+          168.60000038146973,
+          94.49999964237213,
+          0.0
+        ],
+        "post_rotation_deg": [
+          0,
+          0,
+          0
+        ],
+        "automatic_support": true,
+        "bounds_mm": [
+          [
+            168.60000038146973,
+            94.49999964237213,
+            0.0
+          ],
+          [
+            177.60000038146973,
+            103.49999964237213,
+            10.300000190734863
+          ]
+        ],
+        "volume_mm3": 368.81935659984316
+      },
+      {
+        "name": "antenna_stem",
+        "source": "output/revision-4/stl/antenna_stem.stl",
+        "object_id": 9,
+        "translation_mm": [
+          78.39999961853027,
+          157.70000040531158,
+          0.0
+        ],
+        "post_rotation_deg": [
+          0,
+          0,
+          0
+        ],
+        "automatic_support": true,
+        "bounds_mm": [
+          [
+            78.39999961853027,
+            157.70000040531158,
+            0.0
+          ],
+          [
+            89.74355888366699,
+            161.50000035762787,
+            5.3096184730529785
+          ]
+        ],
+        "volume_mm3": 97.27888165104868
+      }
+    ],
+    "material": "PETG",
+    "stock_filament": "Generic PETG @BBL A1",
+    "release_scope": "Complete robot, single-color plate",
+    "insert_pilot_mm": 4.3,
+    "usb_screen_view_side": "left",
+    "wall_loops": 6,
+    "nozzle_temperature_c": 255,
+    "bed_temperature_c": 80,
+    "maximum_volumetric_flow_mm3_s": 8,
+    "support_top_z_distance_mm": 0.3,
+    "support_object_xy_distance_mm": 0.4
+  }
+]
